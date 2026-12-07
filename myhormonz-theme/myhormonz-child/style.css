@@ -1,0 +1,21 @@
+/*
+Theme Name: myhormonz Child
+Theme URI: https://myhormonz.com/
+Description: Child theme for myhormonz (https://myhormonz.com/). Use this child theme for safe custom CSS, JS, and template overrides without modifying the parent theme.
+Author: Faiz Alam
+Author URI: https://faizalam.in
+Template: myhormonz
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: myhormonz-child
+*/
+
+/*
+ * WordPress loads parent theme styles via `myhormonz-theme` (assets/css/theme.css).
+ * Add your CSS overrides in `assets/css/custom.css`, which is enqueued after
+ * the parent theme stylesheet in functions.php so overrides always take precedence.
+ */
